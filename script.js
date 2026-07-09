@@ -335,16 +335,19 @@ const btnCloseModal = document.getElementById('btn-close-modal');
 
 btnUnlockGift.addEventListener('click', () => {
     giftModal.classList.add('active');
+    document.body.classList.add('modal-open');
 });
 
 btnCloseModal.addEventListener('click', () => {
     giftModal.classList.remove('active');
+    document.body.classList.remove('modal-open');
 });
 
 // Close modal when clicking on background overlay
 giftModal.addEventListener('click', (e) => {
     if (e.target === giftModal) {
         giftModal.classList.remove('active');
+        document.body.classList.remove('modal-open');
     }
 });
 
