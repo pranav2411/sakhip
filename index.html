@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNTIL SAKHI NAG'S BIRTHDAY</title>
+    
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@300;400;600;800&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hidden YouTube Player Container -->
+    <div id="yt-player-container">
+        <div id="bg-music-player"></div>
+    </div>
+
+    <!-- MAIN APP WRAPPER -->
+    <main class="app-container">
+
+        <!-- STAGE 1: The Interactive Gift Entrance -->
+        <section id="stage-gift" class="stage active">
+
+
+            <div class="gift-viewport-container">
+                <!-- 3D Gift Box Interactive Component -->
+                <div class="gift-box-wrapper" id="gift-box-interactive">
+                    <div class="gift-box-3d">
+                        <!-- Top Lid -->
+                        <div class="lid-face lid-top"></div>
+                        <div class="lid-face lid-front"></div>
+                        <div class="lid-face lid-back"></div>
+                        <div class="lid-face lid-left"></div>
+                        <div class="lid-face lid-right"></div>
+                        
+                        <!-- Main Box Base -->
+                        <div class="box-face box-front"></div>
+                        <div class="box-face box-back"></div>
+                        <div class="box-face box-left"></div>
+                        <div class="box-face box-right"></div>
+                        <div class="box-face box-top"></div>
+                        <div class="box-face box-bottom"></div>
+
+                        <!-- Ribbon Bows -->
+                        <div class="ribbon-bow-left"></div>
+                        <div class="ribbon-bow-right"></div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="stage-footer">
+                <div class="gift-meta-text">
+                    <span class="meta-label">TO</span> <span class="meta-value">Sakhi Nag</span>
+                    <span class="meta-separator">|</span>
+                    <span class="meta-label">FROM</span> <span class="meta-value">Pranav Khandelwal</span>
+                </div>
+                <div class="tap-to-open">
+                    <i class="fa-solid fa-chevron-up bounce-icon"></i>
+                    <span>TAP TO OPEN</span>
+                </div>
+            </footer>
+        </section>
+
+
+
+        <!-- STAGE 3: The Birthday Celebration Unlock -->
+        <section id="stage-unlock" class="stage">
+            <div class="unlock-card text-center">
+                <div class="party-hat-icon-top">🎉</div>
+                <h1 class="celebration-header">HAPPY BIRTHDAY!</h1>
+                <p class="celebration-subtitle">The wait is over. Something special is waiting for you...</p>
+                <button class="btn-continue-celebration" id="btn-continue-celebration">
+                    Continue <i class="fa-solid fa-arrow-right pulse-arrow"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- STAGE 4: The Birthday Dashboard & Presentation -->
+        <section id="stage-dashboard" class="stage">
+            
+            <!-- Slideshow Background Container -->
+            <div class="slideshow-container" id="slideshow-bg">
+                <div class="slide active" style="background-image: url('assets/photo1.jpg');"></div>
+                <div class="slide" style="background-image: url('assets/photo2.jpg');"></div>
+                <div class="slide" style="background-image: url('assets/photo3.jpg');"></div>
+                <div class="slide" style="background-image: url('assets/photo4.jpg');"></div>
+                <div class="slide" style="background-image: url('assets/photo5.jpg');"></div>
+                <div class="slideshow-overlay"></div>
+            </div>
+
+            <!-- Confetti Canvas -->
+            <canvas id="confetti-canvas"></canvas>
+
+            <!-- Dashboard Content Container -->
+            <div class="dashboard-content">
+                <!-- Top Progress Bar / Pagination Indicators -->
+                <div class="progress-bar-dots" id="slideshow-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                </div>
+
+                <!-- Main Card Design -->
+                <div class="dashboard-card">
+
+
+                    <div class="signature-name" id="dashboard-name">Sakhi Nag</div>
+                    <p class="sign-off-text">With all my love, Pranav Khandelwal</p>
+
+                    <!-- Primary CTA -->
+                    <div class="cta-container">
+                        <button class="btn-unlock-gift" id="btn-unlock-gift">
+                            <i class="fa-solid fa-lock"></i> Unlock my gift <span class="arrow-icon">➔</span>
+                        </button>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SECRET SURPRISE MODAL (UNLOCKED GIFT) -->
+    <div class="modal-overlay" id="gift-modal">
+        <div class="modal-card">
+            <button class="modal-close" id="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content text-center">
+                <div class="modal-icon">🎁</div>
+                <h3 class="modal-title">Happy Birthday, Sakhi!</h3>
+                <div class="modal-letter">
+                    <p>Dear Sakhi,</p>
+                    <p>On your very special day, I wanted to create something unique just for you. Every memory and photo shared here leads to celebrating how wonderful you are in my life.</p>
+                    <p>These pictures capture only a fraction of the beautiful memories we've shared, but they remind me of the laughter, the endless conversations, and the amazing time we spend together. You deserve all the happiness, success, and love in the world.</p>
+                    <p>Here's to another year of creating more beautiful memories together! Hope you loved this little surprise.</p>
+                    <p class="letter-sign-off">With all my love,<br><strong>Pranav</strong></p>
+                </div>
+                <div class="modal-photo-roll">
+                    <img src="assets/photo1.jpg" alt="Memory 1" class="thumbnail-roll">
+                    <img src="assets/photo2.jpg" alt="Memory 2" class="thumbnail-roll">
+                    <img src="assets/photo3.jpg" alt="Memory 3" class="thumbnail-roll">
+                    <img src="assets/photo4.jpg" alt="Memory 4" class="thumbnail-roll">
+                    <img src="assets/photo5.jpg" alt="Memory 5" class="thumbnail-roll">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Audio Control Widget (visible after music starts) -->
+    <div class="audio-control-widget" id="audio-control">
+        <button class="btn-toggle-audio" id="btn-toggle-audio" title="Mute/Unmute Music">
+            <i class="fa-solid fa-music text-active-music"></i>
+            <span class="sound-wave">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+    </div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
