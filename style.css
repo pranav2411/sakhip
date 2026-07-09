@@ -834,8 +834,8 @@ body {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: rgba(9, 6, 11, 0.85);
-    backdrop-filter: blur(15px);
+    background: rgba(9, 6, 11, 0.25);
+    backdrop-filter: blur(1.5px);
     z-index: 100;
     display: flex;
     justify-content: center;
@@ -853,8 +853,8 @@ body {
 }
 
 .modal-card {
-    background: #140f1a;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: transparent;
+    border: none;
     border-radius: 28px;
     width: 90%;
     max-width: 600px;
@@ -862,7 +862,7 @@ body {
     padding: 3rem 2rem 2.5rem;
     position: relative;
     overflow-y: auto;
-    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+    box-shadow: none;
     transform: scale(0.9) translateY(20px);
     transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
 }
@@ -875,12 +875,12 @@ body {
     position: absolute;
     top: 1.2rem;
     right: 1.2rem;
-    background: rgba(255, 255, 255, 0.04);
-    border: none;
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    color: var(--text-muted);
+    color: var(--text-white);
     font-size: 1rem;
     cursor: pointer;
     display: flex;
@@ -890,7 +890,7 @@ body {
 }
 
 .modal-close:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.2);
     color: var(--text-white);
 }
 
@@ -901,20 +901,22 @@ body {
 }
 
 .modal-title {
-    font-size: 1.8rem;
+    font-size: 2.2rem;
     font-weight: 800;
     margin-bottom: 1.5rem;
     color: var(--pink-soft);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 15px rgba(255, 45, 123, 0.4);
 }
 
 .modal-letter {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    line-height: 1.7;
+    color: var(--text-white);
+    font-size: 1.05rem;
+    line-height: 1.8;
     text-align: left;
     margin-bottom: 2.5rem;
     border-left: 3px solid var(--pink-neon);
     padding-left: 1.2rem;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 10px rgba(0, 0, 0, 0.8);
 }
 
 .modal-letter p {
@@ -927,9 +929,10 @@ body {
 
 .letter-sign-off {
     font-family: var(--font-primary);
-    font-size: 1rem;
+    font-size: 1.1rem;
     margin-top: 1.5rem;
     color: var(--text-white);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
 }
 
 /* Horizontal Scrolling Photo Roll inside Modal */
